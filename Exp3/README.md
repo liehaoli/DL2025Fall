@@ -1,38 +1,52 @@
-## 题目一：[对话意图识别]
-深度学习课程期末大作业。其中为了便于本地调试，将.ipynb文件转为.py文件，进行训练和测试。
+# Exp3
 
-命令为：
-```bash
-jupyter nbconvert --to script *.ipynb
-```
+## Overview
+This experiment contains code, notebooks, and outputs for **Experiment 3**.
 
-也可以转回去：
-```bash
-jupyter nbconvert --to notebook your_filename.py
-```
+- Notebooks are primarily authored in Jupyter.
+- A script is provided to convert notebooks to a plain `.py` file for easier submission/review.
 
-由于是本地运行的paddle，可能存在cuddn库的问题，需要查找虚拟环境中的链接文件，并导入，比如：
+## Notebook conversion
+
+Convert a notebook to a Python script (keeps cell structure as comments):
 
 ```bash
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/liliehao/workspace/anaconda3/envs/paddle/lib/python3.10/site-packages/nvidia/cudnn/lib
+jupyter nbconvert --to script exp3.ipynb
 ```
 
-训练脚本：
-main.py
+If you want a cleaner Python-only export:
 
-数据分析脚本：
-analyze_data.py
+```bash
+jupyter nbconvert --to python exp3.ipynb
+```
 
+> Tip: if your notebook name differs, replace `exp3.ipynb` with the actual filename.
 
+## CUDA / cuDNN note
 
-训练日志文件：
+Training will run on CPU by default. To use a GPU, make sure:
 
-record_p5.txt
+- The **NVIDIA driver** is installed and compatible with your GPU.
+- Your **PyTorch** build matches your installed **CUDA** version.
+- **cuDNN** is available (most PyTorch CUDA wheels bundle cuDNN).
 
-record_lambda1.txt
+You can quickly sanity-check GPU availability in Python:
 
-record_lambda2.txt
+```python
+import torch
+print(torch.cuda.is_available())
+print(torch.version.cuda)
+```
 
-record_lambda5.txt
+## Files in this folder
 
-record_lambda8.txt
+### Scripts
+
+- `exp3.py` — main script (typically generated from the notebook)
+- `convert_to_py.sh` — helper script to convert notebooks (`nbconvert`)
+
+### Logs / outputs
+
+- `nohup.out` — stdout/stderr captured from background runs
+- `train.log` — training log (if generated)
+- `*.pt` / `*.pth` — saved model checkpoints (if generated)
