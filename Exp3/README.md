@@ -3,8 +3,13 @@
 
 训练脚本：main.py
 训练日志文件：
-record_p5.txt /n
-record_lambda1.txt /n
-record_lambda2.txt /n
-record_lambda5.txt /n
+
+record_p5.txt
+
+record_lambda1.txt
+
+record_lambda2.txt
+
+record_lambda5.txt
+
 record_lambda8.txt
