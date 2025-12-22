@@ -11,6 +11,12 @@ jupyter nbconvert --to script *.ipynb
 jupyter nbconvert --to notebook your_filename.py
 ```
 
+由于是本地运行的paddle，可能存在cuddn库的问题，需要查找虚拟环境中的链接文件，并导入，比如：
+
+```bash
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/liliehao/workspace/anaconda3/envs/paddle/lib/python3.10/site-packages/nvidia/cudnn/lib
+```
+
 训练脚本：
 main.py
 
