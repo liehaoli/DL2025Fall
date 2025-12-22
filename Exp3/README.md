@@ -1,6 +1,6 @@
 ## 题目一：对话意图识别
 
-深度学习课程期末大作业实验 3。主要包含模型训练/测试脚本、数据分析脚本与训练日志。
+深度学习课程期末大作业实验 3。主要包含模型训练/测试脚本、数据分析脚本、通用工具函数（`utils/`）与训练日志。
 
 ---
 
@@ -36,15 +36,21 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/liliehao/workspace/anaconda3/envs/
 
 ---
 
-## 3. 关键文件
+## 3. 关键文件与目录结构
 
-### 训练脚本
+### 顶层脚本
 
-- `main.py`
+- `main.py`：训练/测试入口脚本
+- `analyze_data.py`：数据分析脚本
 
-### 数据分析脚本
+### utils/
 
-- `analyze_data.py`
+通用模块与工具代码：
+
+- `utils/data.py`：数据读取/预处理相关
+- `utils/models.py`：模型结构定义
+- `utils/metric.py`：评估指标计算
+- `utils/utils.py`：杂项工具函数
 
 ### 训练日志文件
 
