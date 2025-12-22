@@ -1,0 +1,709 @@
+epoch: 1 - step: 50/26470 - total: 5.888777 - intent: 0.773159 - slot: 4.342459
+epoch: 1 - step: 100/26470 - total: 5.379923 - intent: 0.743847 - slot: 3.892228
+epoch: 1 - step: 150/26470 - total: 4.255028 - intent: 0.719227 - slot: 2.816573
+epoch: 1 - step: 200/26470 - total: 3.082801 - intent: 0.658536 - slot: 1.765728
+epoch: 1 - step: 250/26470 - total: 2.730129 - intent: 0.527925 - slot: 1.674280
+epoch: 1 - step: 300/26470 - total: 2.057948 - intent: 0.417948 - slot: 1.222052
+epoch: 1 - step: 350/26470 - total: 1.733926 - intent: 0.339967 - slot: 1.053992
+epoch: 1 - step: 400/26470 - total: 1.685744 - intent: 0.270386 - slot: 1.144972
+epoch: 1 - step: 450/26470 - total: 1.158579 - intent: 0.222472 - slot: 0.713634
+epoch: 1 - step: 500/26470 - total: 1.083200 - intent: 0.193324 - slot: 0.696553
+epoch: 1 - step: 550/26470 - total: 0.951247 - intent: 0.158404 - slot: 0.634438
+epoch: 1 - step: 600/26470 - total: 0.808249 - intent: 0.136852 - slot: 0.534545
+epoch: 1 - step: 650/26470 - total: 0.710507 - intent: 0.116011 - slot: 0.478485
+epoch: 1 - step: 700/26470 - total: 0.723523 - intent: 0.101396 - slot: 0.520731
+epoch: 1 - step: 750/26470 - total: 0.669344 - intent: 0.090552 - slot: 0.488240
+epoch: 1 - step: 800/26470 - total: 0.633138 - intent: 0.078779 - slot: 0.475579
+epoch: 1 - step: 850/26470 - total: 0.410385 - intent: 0.071311 - slot: 0.267763
+epoch: 1 - step: 900/26470 - total: 0.525011 - intent: 0.065757 - slot: 0.393496
+epoch: 1 - step: 950/26470 - total: 0.321560 - intent: 0.060522 - slot: 0.200517
+epoch: 1 - step: 1000/26470 - total: 0.421034 - intent: 0.055525 - slot: 0.309984
+
+[Debug] Max Probability: 0.09602629393339157
+[Debug] Predicted 1s count: 0.0
+Model saved at step 1000 with Intent F1: 0.0000, Slot F1: 0.6472
+intent evalution result: precision: 0.00000, recall: 0.00000,  F1: 0.00000, current best 0.00000
+slot evalution result: precision: 0.62340, recall: 0.67280,  F1: 0.64720, current best 0.64720
+
+epoch: 1 - step: 1050/26470 - total: 0.424730 - intent: 0.046476 - slot: 0.331778
+epoch: 1 - step: 1100/26470 - total: 0.275761 - intent: 0.045890 - slot: 0.183981
+epoch: 1 - step: 1150/26470 - total: 0.308594 - intent: 0.046397 - slot: 0.215799
+epoch: 1 - step: 1200/26470 - total: 0.291098 - intent: 0.037635 - slot: 0.215829
+epoch: 1 - step: 1250/26470 - total: 0.390024 - intent: 0.039637 - slot: 0.310749
+epoch: 1 - step: 1300/26470 - total: 0.305671 - intent: 0.036146 - slot: 0.233380
+epoch: 1 - step: 1350/26470 - total: 0.241740 - intent: 0.034818 - slot: 0.172104
+epoch: 1 - step: 1400/26470 - total: 0.245490 - intent: 0.038521 - slot: 0.168447
+epoch: 1 - step: 1450/26470 - total: 0.200976 - intent: 0.031118 - slot: 0.138740
+epoch: 1 - step: 1500/26470 - total: 0.184080 - intent: 0.036460 - slot: 0.111161
+epoch: 1 - step: 1550/26470 - total: 0.211070 - intent: 0.027778 - slot: 0.155514
+epoch: 1 - step: 1600/26470 - total: 0.256198 - intent: 0.032441 - slot: 0.191315
+epoch: 1 - step: 1650/26470 - total: 0.246819 - intent: 0.030278 - slot: 0.186264
+epoch: 1 - step: 1700/26470 - total: 0.142974 - intent: 0.027643 - slot: 0.087688
+epoch: 1 - step: 1750/26470 - total: 0.253248 - intent: 0.023441 - slot: 0.206366
+epoch: 1 - step: 1800/26470 - total: 0.204755 - intent: 0.028008 - slot: 0.148738
+epoch: 1 - step: 1850/26470 - total: 0.265920 - intent: 0.030703 - slot: 0.204514
+epoch: 1 - step: 1900/26470 - total: 0.098853 - intent: 0.030387 - slot: 0.038078
+epoch: 1 - step: 1950/26470 - total: 0.245205 - intent: 0.029688 - slot: 0.185829
+epoch: 1 - step: 2000/26470 - total: 0.162010 - intent: 0.028171 - slot: 0.105668
+
+[Debug] Max Probability: 0.096585214138031
+[Debug] Predicted 1s count: 0.0
+Model saved at step 2000 with Intent F1: 0.0000, Slot F1: 0.7820
+intent evalution result: precision: 0.00000, recall: 0.00000,  F1: 0.00000, current best 0.00000
+slot evalution result: precision: 0.79500, recall: 0.76950,  F1: 0.78200, current best 0.78200
+
+epoch: 1 - step: 2050/26470 - total: 0.187623 - intent: 0.029522 - slot: 0.128579
+epoch: 1 - step: 2100/26470 - total: 0.282780 - intent: 0.023664 - slot: 0.235453
+epoch: 1 - step: 2150/26470 - total: 0.237887 - intent: 0.024391 - slot: 0.189105
+epoch: 1 - step: 2200/26470 - total: 0.218731 - intent: 0.022944 - slot: 0.172843
+epoch: 1 - step: 2250/26470 - total: 0.265067 - intent: 0.022475 - slot: 0.220118
+epoch: 1 - step: 2300/26470 - total: 0.239132 - intent: 0.025266 - slot: 0.188600
+epoch: 1 - step: 2350/26470 - total: 0.203321 - intent: 0.029322 - slot: 0.144677
+epoch: 1 - step: 2400/26470 - total: 0.254787 - intent: 0.023401 - slot: 0.207984
+epoch: 1 - step: 2450/26470 - total: 0.144630 - intent: 0.021939 - slot: 0.100751
+epoch: 1 - step: 2500/26470 - total: 0.225139 - intent: 0.023625 - slot: 0.177890
+epoch: 1 - step: 2550/26470 - total: 0.094833 - intent: 0.025011 - slot: 0.044812
+epoch: 1 - step: 2600/26470 - total: 0.246980 - intent: 0.018652 - slot: 0.209677
+epoch: 2 - step: 2650/26470 - total: 0.123237 - intent: 0.031495 - slot: 0.060247
+epoch: 2 - step: 2700/26470 - total: 0.197088 - intent: 0.017182 - slot: 0.162724
+epoch: 2 - step: 2750/26470 - total: 0.132080 - intent: 0.019331 - slot: 0.093418
+epoch: 2 - step: 2800/26470 - total: 0.065663 - intent: 0.016806 - slot: 0.032051
+epoch: 2 - step: 2850/26470 - total: 0.116135 - intent: 0.020273 - slot: 0.075589
+epoch: 2 - step: 2900/26470 - total: 0.202827 - intent: 0.022354 - slot: 0.158118
+epoch: 2 - step: 2950/26470 - total: 0.166138 - intent: 0.018149 - slot: 0.129841
+epoch: 2 - step: 3000/26470 - total: 0.282463 - intent: 0.013647 - slot: 0.255170
+
+[Debug] Max Probability: 0.8208825588226318
+[Debug] Predicted 1s count: 9.0
+Model saved at step 3000 with Intent F1: 0.4586, Slot F1: 0.8372
+intent evalution result: precision: 0.97840, recall: 0.29950,  F1: 0.45860, current best 0.45860
+slot evalution result: precision: 0.85020, recall: 0.82460,  F1: 0.83720, current best 0.83720
+
+epoch: 2 - step: 3050/26470 - total: 0.116689 - intent: 0.023997 - slot: 0.068695
+epoch: 2 - step: 3100/26470 - total: 0.059717 - intent: 0.022410 - slot: 0.014896
+epoch: 2 - step: 3150/26470 - total: 0.088457 - intent: 0.018738 - slot: 0.050980
+epoch: 2 - step: 3200/26470 - total: 0.246167 - intent: 0.019229 - slot: 0.207709
+epoch: 2 - step: 3250/26470 - total: 0.176199 - intent: 0.015774 - slot: 0.144652
+epoch: 2 - step: 3300/26470 - total: 0.118705 - intent: 0.016015 - slot: 0.086676
+epoch: 2 - step: 3350/26470 - total: 0.060270 - intent: 0.015697 - slot: 0.028876
+epoch: 2 - step: 3400/26470 - total: 0.099009 - intent: 0.012564 - slot: 0.073882
+epoch: 2 - step: 3450/26470 - total: 0.068770 - intent: 0.017999 - slot: 0.032771
+epoch: 2 - step: 3500/26470 - total: 0.232223 - intent: 0.018018 - slot: 0.196186
+epoch: 2 - step: 3550/26470 - total: 0.158899 - intent: 0.014244 - slot: 0.130411
+epoch: 2 - step: 3600/26470 - total: 0.123224 - intent: 0.014506 - slot: 0.094212
+epoch: 2 - step: 3650/26470 - total: 0.143322 - intent: 0.008658 - slot: 0.126006
+epoch: 2 - step: 3700/26470 - total: 0.156505 - intent: 0.020948 - slot: 0.114609
+epoch: 2 - step: 3750/26470 - total: 0.112738 - intent: 0.009985 - slot: 0.092768
+epoch: 2 - step: 3800/26470 - total: 0.094292 - intent: 0.010157 - slot: 0.073979
+epoch: 2 - step: 3850/26470 - total: 0.136200 - intent: 0.013339 - slot: 0.109523
+epoch: 2 - step: 3900/26470 - total: 0.266271 - intent: 0.017129 - slot: 0.232012
+epoch: 2 - step: 3950/26470 - total: 0.059429 - intent: 0.006955 - slot: 0.045519
+epoch: 2 - step: 4000/26470 - total: 0.171546 - intent: 0.013818 - slot: 0.143910
+
+[Debug] Max Probability: 0.9529423117637634
+[Debug] Predicted 1s count: 13.0
+Model saved at step 4000 with Intent F1: 0.6021, Slot F1: 0.8692
+intent evalution result: precision: 0.95720, recall: 0.43910,  F1: 0.60210, current best 0.60210
+slot evalution result: precision: 0.87970, recall: 0.85890,  F1: 0.86920, current best 0.86920
+
+epoch: 2 - step: 4050/26470 - total: 0.080488 - intent: 0.014663 - slot: 0.051161
+epoch: 2 - step: 4100/26470 - total: 0.071581 - intent: 0.015027 - slot: 0.041526
+epoch: 2 - step: 4150/26470 - total: 0.235079 - intent: 0.010235 - slot: 0.214608
+epoch: 2 - step: 4200/26470 - total: 0.352402 - intent: 0.009624 - slot: 0.333155
+epoch: 2 - step: 4250/26470 - total: 0.237138 - intent: 0.008835 - slot: 0.219467
+epoch: 2 - step: 4300/26470 - total: 0.060796 - intent: 0.014608 - slot: 0.031580
+epoch: 2 - step: 4350/26470 - total: 0.136311 - intent: 0.011435 - slot: 0.113441
+epoch: 2 - step: 4400/26470 - total: 0.068107 - intent: 0.016221 - slot: 0.035666
+epoch: 2 - step: 4450/26470 - total: 0.052455 - intent: 0.008720 - slot: 0.035014
+epoch: 2 - step: 4500/26470 - total: 0.127206 - intent: 0.012709 - slot: 0.101787
+epoch: 2 - step: 4550/26470 - total: 0.042640 - intent: 0.015010 - slot: 0.012621
+epoch: 2 - step: 4600/26470 - total: 0.135387 - intent: 0.011612 - slot: 0.112164
+epoch: 2 - step: 4650/26470 - total: 0.095550 - intent: 0.014010 - slot: 0.067530
+epoch: 2 - step: 4700/26470 - total: 0.140251 - intent: 0.014013 - slot: 0.112224
+epoch: 2 - step: 4750/26470 - total: 0.126558 - intent: 0.012421 - slot: 0.101717
+epoch: 2 - step: 4800/26470 - total: 0.099035 - intent: 0.010538 - slot: 0.077960
+epoch: 2 - step: 4850/26470 - total: 0.109708 - intent: 0.008828 - slot: 0.092052
+epoch: 2 - step: 4900/26470 - total: 0.071537 - intent: 0.012459 - slot: 0.046619
+epoch: 2 - step: 4950/26470 - total: 0.114324 - intent: 0.009687 - slot: 0.094951
+epoch: 2 - step: 5000/26470 - total: 0.167639 - intent: 0.011198 - slot: 0.145243
+
+[Debug] Max Probability: 0.9693590998649597
+[Debug] Predicted 1s count: 19.0
+Model saved at step 5000 with Intent F1: 0.7393, Slot F1: 0.8864
+intent evalution result: precision: 0.97030, recall: 0.59710,  F1: 0.73930, current best 0.73930
+slot evalution result: precision: 0.89700, recall: 0.87610,  F1: 0.88640, current best 0.88640
+
+epoch: 2 - step: 5050/26470 - total: 0.098775 - intent: 0.010642 - slot: 0.077490
+epoch: 2 - step: 5100/26470 - total: 0.462943 - intent: 0.009349 - slot: 0.444246
+epoch: 2 - step: 5150/26470 - total: 0.154642 - intent: 0.007491 - slot: 0.139660
+epoch: 2 - step: 5200/26470 - total: 0.045753 - intent: 0.011423 - slot: 0.022907
+epoch: 2 - step: 5250/26470 - total: 0.113300 - intent: 0.009082 - slot: 0.095135
+epoch: 3 - step: 5300/26470 - total: 0.082347 - intent: 0.011482 - slot: 0.059383
+epoch: 3 - step: 5350/26470 - total: 0.126603 - intent: 0.006711 - slot: 0.113181
+epoch: 3 - step: 5400/26470 - total: 0.068919 - intent: 0.010856 - slot: 0.047208
+epoch: 3 - step: 5450/26470 - total: 0.198497 - intent: 0.007018 - slot: 0.184461
+epoch: 3 - step: 5500/26470 - total: 0.128348 - intent: 0.010672 - slot: 0.107004
+epoch: 3 - step: 5550/26470 - total: 0.056689 - intent: 0.005991 - slot: 0.044706
+epoch: 3 - step: 5600/26470 - total: 0.090152 - intent: 0.007906 - slot: 0.074341
+epoch: 3 - step: 5650/26470 - total: 0.199762 - intent: 0.013439 - slot: 0.172885
+epoch: 3 - step: 5700/26470 - total: 0.184518 - intent: 0.010588 - slot: 0.163342
+epoch: 3 - step: 5750/26470 - total: 0.094662 - intent: 0.007653 - slot: 0.079356
+epoch: 3 - step: 5800/26470 - total: 0.023210 - intent: 0.007980 - slot: 0.007250
+epoch: 3 - step: 5850/26470 - total: 0.164042 - intent: 0.008084 - slot: 0.147874
+epoch: 3 - step: 5900/26470 - total: 0.088503 - intent: 0.009072 - slot: 0.070360
+epoch: 3 - step: 5950/26470 - total: 0.053800 - intent: 0.007515 - slot: 0.038771
+epoch: 3 - step: 6000/26470 - total: 0.163976 - intent: 0.005255 - slot: 0.153465
+
+[Debug] Max Probability: 0.9587424397468567
+[Debug] Predicted 1s count: 21.0
+Model saved at step 6000 with Intent F1: 0.7704, Slot F1: 0.8954
+intent evalution result: precision: 0.96400, recall: 0.64160,  F1: 0.77040, current best 0.77040
+slot evalution result: precision: 0.90270, recall: 0.88810,  F1: 0.89540, current best 0.89540
+
+epoch: 3 - step: 6050/26470 - total: 0.041474 - intent: 0.009254 - slot: 0.022965
+epoch: 3 - step: 6100/26470 - total: 0.049580 - intent: 0.008061 - slot: 0.033459
+epoch: 3 - step: 6150/26470 - total: 0.040349 - intent: 0.010530 - slot: 0.019288
+epoch: 3 - step: 6200/26470 - total: 0.228146 - intent: 0.007012 - slot: 0.214123
+epoch: 3 - step: 6250/26470 - total: 0.027565 - intent: 0.005212 - slot: 0.017140
+epoch: 3 - step: 6300/26470 - total: 0.148587 - intent: 0.005340 - slot: 0.137907
+epoch: 3 - step: 6350/26470 - total: 0.094920 - intent: 0.009334 - slot: 0.076252
+epoch: 3 - step: 6400/26470 - total: 0.062857 - intent: 0.009280 - slot: 0.044296
+epoch: 3 - step: 6450/26470 - total: 0.186601 - intent: 0.005081 - slot: 0.176439
+epoch: 3 - step: 6500/26470 - total: 0.100683 - intent: 0.004764 - slot: 0.091154
+epoch: 3 - step: 6550/26470 - total: 0.026554 - intent: 0.010068 - slot: 0.006418
+epoch: 3 - step: 6600/26470 - total: 0.099059 - intent: 0.015463 - slot: 0.068132
+epoch: 3 - step: 6650/26470 - total: 0.162963 - intent: 0.009473 - slot: 0.144017
+epoch: 3 - step: 6700/26470 - total: 0.063830 - intent: 0.004319 - slot: 0.055193
+epoch: 3 - step: 6750/26470 - total: 0.237160 - intent: 0.012622 - slot: 0.211916
+epoch: 3 - step: 6800/26470 - total: 0.152672 - intent: 0.005536 - slot: 0.141599
+epoch: 3 - step: 6850/26470 - total: 0.122094 - intent: 0.007745 - slot: 0.106604
+epoch: 3 - step: 6900/26470 - total: 0.217824 - intent: 0.007218 - slot: 0.203388
+epoch: 3 - step: 6950/26470 - total: 0.064952 - intent: 0.011405 - slot: 0.042143
+epoch: 3 - step: 7000/26470 - total: 0.052714 - intent: 0.013639 - slot: 0.025435
+
+[Debug] Max Probability: 0.9641578197479248
+[Debug] Predicted 1s count: 22.0
+Model saved at step 7000 with Intent F1: 0.8279, Slot F1: 0.9045
+intent evalution result: precision: 0.96950, recall: 0.72230,  F1: 0.82790, current best 0.82790
+slot evalution result: precision: 0.91150, recall: 0.89750,  F1: 0.90450, current best 0.90450
+
+epoch: 3 - step: 7050/26470 - total: 0.217624 - intent: 0.005862 - slot: 0.205899
+epoch: 3 - step: 7100/26470 - total: 0.122181 - intent: 0.007578 - slot: 0.107024
+epoch: 3 - step: 7150/26470 - total: 0.142126 - intent: 0.005834 - slot: 0.130459
+epoch: 3 - step: 7200/26470 - total: 0.036644 - intent: 0.008219 - slot: 0.020207
+epoch: 3 - step: 7250/26470 - total: 0.124137 - intent: 0.005856 - slot: 0.112425
+epoch: 3 - step: 7300/26470 - total: 0.098366 - intent: 0.007292 - slot: 0.083782
+epoch: 3 - step: 7350/26470 - total: 0.132606 - intent: 0.008668 - slot: 0.115270
+epoch: 3 - step: 7400/26470 - total: 0.074206 - intent: 0.009395 - slot: 0.055416
+epoch: 3 - step: 7450/26470 - total: 0.074092 - intent: 0.004950 - slot: 0.064191
+epoch: 3 - step: 7500/26470 - total: 0.110272 - intent: 0.005825 - slot: 0.098621
+epoch: 3 - step: 7550/26470 - total: 0.148712 - intent: 0.005427 - slot: 0.137858
+epoch: 3 - step: 7600/26470 - total: 0.050796 - intent: 0.011013 - slot: 0.028770
+epoch: 3 - step: 7650/26470 - total: 0.027406 - intent: 0.011700 - slot: 0.004005
+epoch: 3 - step: 7700/26470 - total: 0.121672 - intent: 0.008378 - slot: 0.104916
+epoch: 3 - step: 7750/26470 - total: 0.071212 - intent: 0.008561 - slot: 0.054089
+epoch: 3 - step: 7800/26470 - total: 0.249187 - intent: 0.009163 - slot: 0.230861
+epoch: 3 - step: 7850/26470 - total: 0.053722 - intent: 0.007192 - slot: 0.039339
+epoch: 3 - step: 7900/26470 - total: 0.073111 - intent: 0.010526 - slot: 0.052060
+epoch: 4 - step: 7950/26470 - total: 0.056882 - intent: 0.009765 - slot: 0.037351
+epoch: 4 - step: 8000/26470 - total: 0.087486 - intent: 0.005965 - slot: 0.075555
+
+[Debug] Max Probability: 0.9465242624282837
+[Debug] Predicted 1s count: 21.0
+Model saved at step 8000 with Intent F1: 0.8081, Slot F1: 0.9061
+intent evalution result: precision: 0.97260, recall: 0.69120,  F1: 0.80810, current best 0.82790
+slot evalution result: precision: 0.91360, recall: 0.89880,  F1: 0.90610, current best 0.90610
+
+epoch: 4 - step: 8050/26470 - total: 0.054776 - intent: 0.006833 - slot: 0.041110
+epoch: 4 - step: 8100/26470 - total: 0.133591 - intent: 0.006956 - slot: 0.119679
+epoch: 4 - step: 8150/26470 - total: 0.101688 - intent: 0.006549 - slot: 0.088589
+epoch: 4 - step: 8200/26470 - total: 0.047120 - intent: 0.010008 - slot: 0.027103
+epoch: 4 - step: 8250/26470 - total: 0.063790 - intent: 0.005442 - slot: 0.052907
+epoch: 4 - step: 8300/26470 - total: 0.037499 - intent: 0.005760 - slot: 0.025980
+epoch: 4 - step: 8350/26470 - total: 0.041400 - intent: 0.006963 - slot: 0.027473
+epoch: 4 - step: 8400/26470 - total: 0.099158 - intent: 0.008183 - slot: 0.082793
+epoch: 4 - step: 8450/26470 - total: 0.034376 - intent: 0.006551 - slot: 0.021275
+epoch: 4 - step: 8500/26470 - total: 0.075122 - intent: 0.002397 - slot: 0.070328
+epoch: 4 - step: 8550/26470 - total: 0.040391 - intent: 0.007570 - slot: 0.025250
+epoch: 4 - step: 8600/26470 - total: 0.040372 - intent: 0.005243 - slot: 0.029886
+epoch: 4 - step: 8650/26470 - total: 0.087387 - intent: 0.006996 - slot: 0.073394
+epoch: 4 - step: 8700/26470 - total: 0.043638 - intent: 0.009127 - slot: 0.025385
+epoch: 4 - step: 8750/26470 - total: 0.035071 - intent: 0.007591 - slot: 0.019890
+epoch: 4 - step: 8800/26470 - total: 0.176824 - intent: 0.008141 - slot: 0.160541
+epoch: 4 - step: 8850/26470 - total: 0.147762 - intent: 0.003687 - slot: 0.140388
+epoch: 4 - step: 8900/26470 - total: 0.040751 - intent: 0.009090 - slot: 0.022572
+epoch: 4 - step: 8950/26470 - total: 0.062825 - intent: 0.004240 - slot: 0.054345
+epoch: 4 - step: 9000/26470 - total: 0.098289 - intent: 0.005538 - slot: 0.087213
+
+[Debug] Max Probability: 0.9475099444389343
+[Debug] Predicted 1s count: 22.0
+Model saved at step 9000 with Intent F1: 0.8169, Slot F1: 0.9113
+intent evalution result: precision: 0.97240, recall: 0.70420,  F1: 0.81690, current best 0.82790
+slot evalution result: precision: 0.91690, recall: 0.90580,  F1: 0.91130, current best 0.91130
+
+epoch: 4 - step: 9050/26470 - total: 0.064996 - intent: 0.009404 - slot: 0.046189
+epoch: 4 - step: 9100/26470 - total: 0.027285 - intent: 0.010659 - slot: 0.005968
+epoch: 4 - step: 9150/26470 - total: 0.056691 - intent: 0.007538 - slot: 0.041616
+epoch: 4 - step: 9200/26470 - total: 0.115217 - intent: 0.014391 - slot: 0.086435
+epoch: 4 - step: 9250/26470 - total: 0.155655 - intent: 0.006287 - slot: 0.143080
+epoch: 4 - step: 9300/26470 - total: 0.036674 - intent: 0.006812 - slot: 0.023050
+epoch: 4 - step: 9350/26470 - total: 0.069480 - intent: 0.006382 - slot: 0.056715
+epoch: 4 - step: 9400/26470 - total: 0.278550 - intent: 0.005413 - slot: 0.267723
+epoch: 4 - step: 9450/26470 - total: 0.023531 - intent: 0.008093 - slot: 0.007344
+epoch: 4 - step: 9500/26470 - total: 0.172705 - intent: 0.010243 - slot: 0.152219
+epoch: 4 - step: 9550/26470 - total: 0.084533 - intent: 0.008998 - slot: 0.066537
+epoch: 4 - step: 9600/26470 - total: 0.117746 - intent: 0.005370 - slot: 0.107005
+epoch: 4 - step: 9650/26470 - total: 0.035960 - intent: 0.007178 - slot: 0.021604
+epoch: 4 - step: 9700/26470 - total: 0.171263 - intent: 0.008445 - slot: 0.154372
+epoch: 4 - step: 9750/26470 - total: 0.017994 - intent: 0.007034 - slot: 0.003927
+epoch: 4 - step: 9800/26470 - total: 0.111047 - intent: 0.005360 - slot: 0.100327
+epoch: 4 - step: 9850/26470 - total: 0.064116 - intent: 0.007839 - slot: 0.048438
+epoch: 4 - step: 9900/26470 - total: 0.068521 - intent: 0.007871 - slot: 0.052779
+epoch: 4 - step: 9950/26470 - total: 0.030181 - intent: 0.003590 - slot: 0.023002
+epoch: 4 - step: 10000/26470 - total: 0.041965 - intent: 0.005122 - slot: 0.031722
+
+[Debug] Max Probability: 0.9094287157058716
+[Debug] Predicted 1s count: 22.0
+Model saved at step 10000 with Intent F1: 0.8430, Slot F1: 0.9104
+intent evalution result: precision: 0.97270, recall: 0.74380,  F1: 0.84300, current best 0.84300
+slot evalution result: precision: 0.91890, recall: 0.90210,  F1: 0.91040, current best 0.91130
+
+epoch: 4 - step: 10050/26470 - total: 0.168763 - intent: 0.007036 - slot: 0.154690
+epoch: 4 - step: 10100/26470 - total: 0.079692 - intent: 0.006311 - slot: 0.067070
+epoch: 4 - step: 10150/26470 - total: 0.069795 - intent: 0.011260 - slot: 0.047275
+epoch: 4 - step: 10200/26470 - total: 0.058653 - intent: 0.005152 - slot: 0.048350
+epoch: 4 - step: 10250/26470 - total: 0.094620 - intent: 0.007154 - slot: 0.080311
+epoch: 4 - step: 10300/26470 - total: 0.098858 - intent: 0.005539 - slot: 0.087781
+epoch: 4 - step: 10350/26470 - total: 0.041325 - intent: 0.007259 - slot: 0.026808
+epoch: 4 - step: 10400/26470 - total: 0.255049 - intent: 0.009074 - slot: 0.236901
+epoch: 4 - step: 10450/26470 - total: 0.054497 - intent: 0.008545 - slot: 0.037407
+epoch: 4 - step: 10500/26470 - total: 0.093628 - intent: 0.010296 - slot: 0.073037
+epoch: 4 - step: 10550/26470 - total: 0.146415 - intent: 0.005075 - slot: 0.136264
+epoch: 5 - step: 10600/26470 - total: 0.200192 - intent: 0.003456 - slot: 0.193281
+epoch: 5 - step: 10650/26470 - total: 0.036357 - intent: 0.007719 - slot: 0.020919
+epoch: 5 - step: 10700/26470 - total: 0.077455 - intent: 0.005799 - slot: 0.065857
+epoch: 5 - step: 10750/26470 - total: 0.043082 - intent: 0.010015 - slot: 0.023052
+epoch: 5 - step: 10800/26470 - total: 0.087307 - intent: 0.005928 - slot: 0.075452
+epoch: 5 - step: 10850/26470 - total: 0.224952 - intent: 0.005294 - slot: 0.214364
+epoch: 5 - step: 10900/26470 - total: 0.158926 - intent: 0.008498 - slot: 0.141931
+epoch: 5 - step: 10950/26470 - total: 0.073430 - intent: 0.006140 - slot: 0.061149
+epoch: 5 - step: 11000/26470 - total: 0.033477 - intent: 0.004126 - slot: 0.025224
+
+[Debug] Max Probability: 0.8836197853088379
+[Debug] Predicted 1s count: 22.0
+intent evalution result: precision: 0.97380, recall: 0.73120,  F1: 0.83530, current best 0.84300
+slot evalution result: precision: 0.91390, recall: 0.90200,  F1: 0.90790, current best 0.91130
+
+epoch: 5 - step: 11050/26470 - total: 0.048426 - intent: 0.005072 - slot: 0.038281
+epoch: 5 - step: 11100/26470 - total: 0.096604 - intent: 0.004325 - slot: 0.087954
+epoch: 5 - step: 11150/26470 - total: 0.018146 - intent: 0.002683 - slot: 0.012780
+epoch: 5 - step: 11200/26470 - total: 0.252828 - intent: 0.009708 - slot: 0.233411
+epoch: 5 - step: 11250/26470 - total: 0.103115 - intent: 0.008234 - slot: 0.086648
+epoch: 5 - step: 11300/26470 - total: 0.054057 - intent: 0.011834 - slot: 0.030388
+epoch: 5 - step: 11350/26470 - total: 0.043980 - intent: 0.005022 - slot: 0.033935
+epoch: 5 - step: 11400/26470 - total: 0.040313 - intent: 0.005563 - slot: 0.029187
+epoch: 5 - step: 11450/26470 - total: 0.025589 - intent: 0.005391 - slot: 0.014808
+epoch: 5 - step: 11500/26470 - total: 0.247982 - intent: 0.006728 - slot: 0.234526
+epoch: 5 - step: 11550/26470 - total: 0.020359 - intent: 0.008482 - slot: 0.003394
+epoch: 5 - step: 11600/26470 - total: 0.046161 - intent: 0.006004 - slot: 0.034154
+epoch: 5 - step: 11650/26470 - total: 0.054623 - intent: 0.005295 - slot: 0.044033
+epoch: 5 - step: 11700/26470 - total: 0.032399 - intent: 0.005125 - slot: 0.022149
+epoch: 5 - step: 11750/26470 - total: 0.083986 - intent: 0.005967 - slot: 0.072052
+epoch: 5 - step: 11800/26470 - total: 0.204341 - intent: 0.003577 - slot: 0.197188
+epoch: 5 - step: 11850/26470 - total: 0.122437 - intent: 0.008044 - slot: 0.106348
+epoch: 5 - step: 11900/26470 - total: 0.045879 - intent: 0.006630 - slot: 0.032619
+epoch: 5 - step: 11950/26470 - total: 0.075999 - intent: 0.004100 - slot: 0.067799
+epoch: 5 - step: 12000/26470 - total: 0.036934 - intent: 0.007121 - slot: 0.022693
+
+[Debug] Max Probability: 0.9387861490249634
+[Debug] Predicted 1s count: 21.0
+Model saved at step 12000 with Intent F1: 0.8384, Slot F1: 0.9209
+intent evalution result: precision: 0.97230, recall: 0.73690,  F1: 0.83840, current best 0.84300
+slot evalution result: precision: 0.92840, recall: 0.91350,  F1: 0.92090, current best 0.92090
+
+epoch: 5 - step: 12050/26470 - total: 0.056315 - intent: 0.004764 - slot: 0.046786
+epoch: 5 - step: 12100/26470 - total: 0.033379 - intent: 0.007042 - slot: 0.019296
+epoch: 5 - step: 12150/26470 - total: 0.074878 - intent: 0.008586 - slot: 0.057705
+epoch: 5 - step: 12200/26470 - total: 0.036643 - intent: 0.006224 - slot: 0.024194
+epoch: 5 - step: 12250/26470 - total: 0.025130 - intent: 0.007880 - slot: 0.009370
+epoch: 5 - step: 12300/26470 - total: 0.138178 - intent: 0.003434 - slot: 0.131311
+epoch: 5 - step: 12350/26470 - total: 0.114194 - intent: 0.004430 - slot: 0.105335
+epoch: 5 - step: 12400/26470 - total: 0.024422 - intent: 0.005973 - slot: 0.012476
+epoch: 5 - step: 12450/26470 - total: 0.067631 - intent: 0.010053 - slot: 0.047525
+epoch: 5 - step: 12500/26470 - total: 0.035649 - intent: 0.009574 - slot: 0.016500
+epoch: 5 - step: 12550/26470 - total: 0.018001 - intent: 0.005053 - slot: 0.007895
+epoch: 5 - step: 12600/26470 - total: 0.059553 - intent: 0.007162 - slot: 0.045229
+epoch: 5 - step: 12650/26470 - total: 0.068139 - intent: 0.007227 - slot: 0.053685
+epoch: 5 - step: 12700/26470 - total: 0.045502 - intent: 0.007229 - slot: 0.031044
+epoch: 5 - step: 12750/26470 - total: 0.105609 - intent: 0.010542 - slot: 0.084525
+epoch: 5 - step: 12800/26470 - total: 0.030067 - intent: 0.006021 - slot: 0.018025
+epoch: 5 - step: 12850/26470 - total: 0.060816 - intent: 0.006928 - slot: 0.046959
+epoch: 5 - step: 12900/26470 - total: 0.052444 - intent: 0.005438 - slot: 0.041567
+epoch: 5 - step: 12950/26470 - total: 0.045026 - intent: 0.006969 - slot: 0.031087
+epoch: 5 - step: 13000/26470 - total: 0.024420 - intent: 0.005828 - slot: 0.012764
+
+[Debug] Max Probability: 0.9101923108100891
+[Debug] Predicted 1s count: 22.0
+Model saved at step 13000 with Intent F1: 0.8605, Slot F1: 0.9235
+intent evalution result: precision: 0.97090, recall: 0.77270,  F1: 0.86050, current best 0.86050
+slot evalution result: precision: 0.92930, recall: 0.91770,  F1: 0.92350, current best 0.92350
+
+epoch: 5 - step: 13050/26470 - total: 0.036425 - intent: 0.006172 - slot: 0.024082
+epoch: 5 - step: 13100/26470 - total: 0.056497 - intent: 0.009433 - slot: 0.037630
+epoch: 5 - step: 13150/26470 - total: 0.086712 - intent: 0.007651 - slot: 0.071409
+epoch: 5 - step: 13200/26470 - total: 0.023678 - intent: 0.003500 - slot: 0.016678
+epoch: 6 - step: 13250/26470 - total: 0.019049 - intent: 0.006912 - slot: 0.005226
+epoch: 6 - step: 13300/26470 - total: 0.009668 - intent: 0.003130 - slot: 0.003409
+epoch: 6 - step: 13350/26470 - total: 0.060164 - intent: 0.006516 - slot: 0.047132
+epoch: 6 - step: 13400/26470 - total: 0.024404 - intent: 0.007592 - slot: 0.009219
+epoch: 6 - step: 13450/26470 - total: 0.022928 - intent: 0.004861 - slot: 0.013206
+epoch: 6 - step: 13500/26470 - total: 0.026922 - intent: 0.003197 - slot: 0.020527
+epoch: 6 - step: 13550/26470 - total: 0.111494 - intent: 0.007048 - slot: 0.097398
+epoch: 6 - step: 13600/26470 - total: 0.029076 - intent: 0.006455 - slot: 0.016167
+epoch: 6 - step: 13650/26470 - total: 0.019967 - intent: 0.006502 - slot: 0.006962
+epoch: 6 - step: 13700/26470 - total: 0.075216 - intent: 0.007985 - slot: 0.059246
+epoch: 6 - step: 13750/26470 - total: 0.037119 - intent: 0.008357 - slot: 0.020406
+epoch: 6 - step: 13800/26470 - total: 0.020722 - intent: 0.005848 - slot: 0.009025
+epoch: 6 - step: 13850/26470 - total: 0.027086 - intent: 0.006365 - slot: 0.014355
+epoch: 6 - step: 13900/26470 - total: 0.085801 - intent: 0.004574 - slot: 0.076654
+epoch: 6 - step: 13950/26470 - total: 0.054816 - intent: 0.007427 - slot: 0.039961
+epoch: 6 - step: 14000/26470 - total: 0.046185 - intent: 0.004064 - slot: 0.038057
+
+[Debug] Max Probability: 0.9277478456497192
+[Debug] Predicted 1s count: 22.0
+intent evalution result: precision: 0.97250, recall: 0.75000,  F1: 0.84690, current best 0.86050
+slot evalution result: precision: 0.92980, recall: 0.91600,  F1: 0.92290, current best 0.92350
+
+epoch: 6 - step: 14050/26470 - total: 0.298095 - intent: 0.004208 - slot: 0.289678
+epoch: 6 - step: 14100/26470 - total: 0.049831 - intent: 0.005801 - slot: 0.038229
+epoch: 6 - step: 14150/26470 - total: 0.049667 - intent: 0.006412 - slot: 0.036844
+epoch: 6 - step: 14200/26470 - total: 0.041688 - intent: 0.006991 - slot: 0.027705
+epoch: 6 - step: 14250/26470 - total: 0.039538 - intent: 0.005069 - slot: 0.029400
+epoch: 6 - step: 14300/26470 - total: 0.033946 - intent: 0.004598 - slot: 0.024749
+epoch: 6 - step: 14350/26470 - total: 0.070849 - intent: 0.006265 - slot: 0.058318
+epoch: 6 - step: 14400/26470 - total: 0.050117 - intent: 0.006253 - slot: 0.037611
+epoch: 6 - step: 14450/26470 - total: 0.133279 - intent: 0.005512 - slot: 0.122255
+epoch: 6 - step: 14500/26470 - total: 0.086840 - intent: 0.012942 - slot: 0.060955
+epoch: 6 - step: 14550/26470 - total: 0.037973 - intent: 0.004747 - slot: 0.028479
+epoch: 6 - step: 14600/26470 - total: 0.079815 - intent: 0.004628 - slot: 0.070558
+epoch: 6 - step: 14650/26470 - total: 0.013850 - intent: 0.006231 - slot: 0.001387
+epoch: 6 - step: 14700/26470 - total: 0.035427 - intent: 0.005127 - slot: 0.025173
+epoch: 6 - step: 14750/26470 - total: 0.034245 - intent: 0.006222 - slot: 0.021801
+epoch: 6 - step: 14800/26470 - total: 0.026057 - intent: 0.005746 - slot: 0.014566
+epoch: 6 - step: 14850/26470 - total: 0.138425 - intent: 0.005566 - slot: 0.127293
+epoch: 6 - step: 14900/26470 - total: 0.107370 - intent: 0.006569 - slot: 0.094231
+epoch: 6 - step: 14950/26470 - total: 0.017473 - intent: 0.006602 - slot: 0.004270
+epoch: 6 - step: 15000/26470 - total: 0.101770 - intent: 0.009921 - slot: 0.081929
+
+[Debug] Max Probability: 0.9415830969810486
+[Debug] Predicted 1s count: 21.0
+intent evalution result: precision: 0.97670, recall: 0.75200,  F1: 0.84970, current best 0.86050
+slot evalution result: precision: 0.92620, recall: 0.91460,  F1: 0.92040, current best 0.92350
+
+epoch: 6 - step: 15050/26470 - total: 0.059596 - intent: 0.005993 - slot: 0.047610
+epoch: 6 - step: 15100/26470 - total: 0.022975 - intent: 0.005112 - slot: 0.012751
+epoch: 6 - step: 15150/26470 - total: 0.033387 - intent: 0.005823 - slot: 0.021740
+epoch: 6 - step: 15200/26470 - total: 0.018888 - intent: 0.005047 - slot: 0.008793
+epoch: 6 - step: 15250/26470 - total: 0.400029 - intent: 0.004452 - slot: 0.391126
+epoch: 6 - step: 15300/26470 - total: 0.031069 - intent: 0.006189 - slot: 0.018691
+epoch: 6 - step: 15350/26470 - total: 0.065721 - intent: 0.007608 - slot: 0.050505
+epoch: 6 - step: 15400/26470 - total: 0.046167 - intent: 0.005986 - slot: 0.034195
+epoch: 6 - step: 15450/26470 - total: 0.016769 - intent: 0.005029 - slot: 0.006710
+epoch: 6 - step: 15500/26470 - total: 0.221403 - intent: 0.007146 - slot: 0.207111
+epoch: 6 - step: 15550/26470 - total: 0.039178 - intent: 0.006814 - slot: 0.025550
+epoch: 6 - step: 15600/26470 - total: 0.032349 - intent: 0.005519 - slot: 0.021312
+epoch: 6 - step: 15650/26470 - total: 0.044799 - intent: 0.003554 - slot: 0.037691
+epoch: 6 - step: 15700/26470 - total: 0.075239 - intent: 0.007819 - slot: 0.059602
+epoch: 6 - step: 15750/26470 - total: 0.043577 - intent: 0.008558 - slot: 0.026461
+epoch: 6 - step: 15800/26470 - total: 0.082336 - intent: 0.004894 - slot: 0.072549
+epoch: 6 - step: 15850/26470 - total: 0.021515 - intent: 0.007973 - slot: 0.005568
+epoch: 7 - step: 15900/26470 - total: 0.037012 - intent: 0.004487 - slot: 0.028038
+epoch: 7 - step: 15950/26470 - total: 0.024281 - intent: 0.005749 - slot: 0.012782
+epoch: 7 - step: 16000/26470 - total: 0.131967 - intent: 0.007387 - slot: 0.117192
+
+[Debug] Max Probability: 0.9262516498565674
+[Debug] Predicted 1s count: 20.0
+Model saved at step 16000 with Intent F1: 0.8403, Slot F1: 0.9283
+intent evalution result: precision: 0.97620, recall: 0.73750,  F1: 0.84030, current best 0.86050
+slot evalution result: precision: 0.93480, recall: 0.92180,  F1: 0.92830, current best 0.92830
+
+epoch: 7 - step: 16050/26470 - total: 0.021728 - intent: 0.004983 - slot: 0.011762
+epoch: 7 - step: 16100/26470 - total: 0.102292 - intent: 0.003392 - slot: 0.095509
+epoch: 7 - step: 16150/26470 - total: 0.035915 - intent: 0.003888 - slot: 0.028140
+epoch: 7 - step: 16200/26470 - total: 0.048806 - intent: 0.007998 - slot: 0.032809
+epoch: 7 - step: 16250/26470 - total: 0.037806 - intent: 0.004827 - slot: 0.028153
+epoch: 7 - step: 16300/26470 - total: 0.232274 - intent: 0.007842 - slot: 0.216590
+epoch: 7 - step: 16350/26470 - total: 0.046737 - intent: 0.004218 - slot: 0.038300
+epoch: 7 - step: 16400/26470 - total: 0.073672 - intent: 0.006361 - slot: 0.060950
+epoch: 7 - step: 16450/26470 - total: 0.017206 - intent: 0.004906 - slot: 0.007393
+epoch: 7 - step: 16500/26470 - total: 0.026903 - intent: 0.007671 - slot: 0.011561
+epoch: 7 - step: 16550/26470 - total: 0.030639 - intent: 0.009183 - slot: 0.012273
+epoch: 7 - step: 16600/26470 - total: 0.016386 - intent: 0.006238 - slot: 0.003909
+epoch: 7 - step: 16650/26470 - total: 0.065455 - intent: 0.005880 - slot: 0.053695
+epoch: 7 - step: 16700/26470 - total: 0.089218 - intent: 0.003959 - slot: 0.081301
+epoch: 7 - step: 16750/26470 - total: 0.099995 - intent: 0.002806 - slot: 0.094384
+epoch: 7 - step: 16800/26470 - total: 0.093186 - intent: 0.004069 - slot: 0.085048
+epoch: 7 - step: 16850/26470 - total: 0.045280 - intent: 0.005081 - slot: 0.035117
+epoch: 7 - step: 16900/26470 - total: 0.025223 - intent: 0.009895 - slot: 0.005434
+epoch: 7 - step: 16950/26470 - total: 0.046924 - intent: 0.007660 - slot: 0.031603
+epoch: 7 - step: 17000/26470 - total: 0.033018 - intent: 0.005691 - slot: 0.021635
+
+[Debug] Max Probability: 0.9312693476676941
+[Debug] Predicted 1s count: 21.0
+intent evalution result: precision: 0.97340, recall: 0.77070,  F1: 0.86030, current best 0.86050
+slot evalution result: precision: 0.93540, recall: 0.92020,  F1: 0.92770, current best 0.92830
+
+epoch: 7 - step: 17050/26470 - total: 0.023384 - intent: 0.005104 - slot: 0.013177
+epoch: 7 - step: 17100/26470 - total: 0.022354 - intent: 0.006834 - slot: 0.008687
+epoch: 7 - step: 17150/26470 - total: 0.105304 - intent: 0.006091 - slot: 0.093122
+epoch: 7 - step: 17200/26470 - total: 0.063836 - intent: 0.003841 - slot: 0.056153
+epoch: 7 - step: 17250/26470 - total: 0.061664 - intent: 0.005876 - slot: 0.049912
+epoch: 7 - step: 17300/26470 - total: 0.030000 - intent: 0.005091 - slot: 0.019817
+epoch: 7 - step: 17350/26470 - total: 0.025271 - intent: 0.010146 - slot: 0.004980
+epoch: 7 - step: 17400/26470 - total: 0.080274 - intent: 0.005545 - slot: 0.069185
+epoch: 7 - step: 17450/26470 - total: 0.035324 - intent: 0.006320 - slot: 0.022684
+epoch: 7 - step: 17500/26470 - total: 0.074588 - intent: 0.005636 - slot: 0.063315
+epoch: 7 - step: 17550/26470 - total: 0.070424 - intent: 0.009030 - slot: 0.052363
+epoch: 7 - step: 17600/26470 - total: 0.282999 - intent: 0.004582 - slot: 0.273835
+epoch: 7 - step: 17650/26470 - total: 0.046593 - intent: 0.005148 - slot: 0.036296
+epoch: 7 - step: 17700/26470 - total: 0.021887 - intent: 0.007230 - slot: 0.007427
+epoch: 7 - step: 17750/26470 - total: 0.133177 - intent: 0.007683 - slot: 0.117811
+epoch: 7 - step: 17800/26470 - total: 0.073992 - intent: 0.005264 - slot: 0.063464
+epoch: 7 - step: 17850/26470 - total: 0.021788 - intent: 0.004355 - slot: 0.013078
+epoch: 7 - step: 17900/26470 - total: 0.157025 - intent: 0.008325 - slot: 0.140375
+epoch: 7 - step: 17950/26470 - total: 0.027726 - intent: 0.007401 - slot: 0.012923
+epoch: 7 - step: 18000/26470 - total: 0.038742 - intent: 0.006827 - slot: 0.025089
+
+[Debug] Max Probability: 0.8907492756843567
+[Debug] Predicted 1s count: 21.0
+intent evalution result: precision: 0.97340, recall: 0.76410,  F1: 0.85610, current best 0.86050
+slot evalution result: precision: 0.93000, recall: 0.91540,  F1: 0.92270, current best 0.92830
+
+epoch: 7 - step: 18050/26470 - total: 0.151813 - intent: 0.007401 - slot: 0.137010
+epoch: 7 - step: 18100/26470 - total: 0.020372 - intent: 0.004750 - slot: 0.010871
+epoch: 7 - step: 18150/26470 - total: 0.026998 - intent: 0.006447 - slot: 0.014104
+epoch: 7 - step: 18200/26470 - total: 0.017031 - intent: 0.004950 - slot: 0.007132
+epoch: 7 - step: 18250/26470 - total: 0.012433 - intent: 0.005080 - slot: 0.002273
+epoch: 7 - step: 18300/26470 - total: 0.035731 - intent: 0.005532 - slot: 0.024666
+epoch: 7 - step: 18350/26470 - total: 0.018422 - intent: 0.007252 - slot: 0.003918
+epoch: 7 - step: 18400/26470 - total: 0.022511 - intent: 0.006332 - slot: 0.009847
+epoch: 7 - step: 18450/26470 - total: 0.071558 - intent: 0.006251 - slot: 0.059056
+epoch: 7 - step: 18500/26470 - total: 0.055023 - intent: 0.006023 - slot: 0.042978
+epoch: 8 - step: 18550/26470 - total: 0.062354 - intent: 0.004720 - slot: 0.052914
+epoch: 8 - step: 18600/26470 - total: 0.016513 - intent: 0.004060 - slot: 0.008393
+epoch: 8 - step: 18650/26470 - total: 0.019496 - intent: 0.005802 - slot: 0.007893
+epoch: 8 - step: 18700/26470 - total: 0.029027 - intent: 0.008302 - slot: 0.012423
+epoch: 8 - step: 18750/26470 - total: 0.082738 - intent: 0.007363 - slot: 0.068012
+epoch: 8 - step: 18800/26470 - total: 0.015685 - intent: 0.005057 - slot: 0.005571
+epoch: 8 - step: 18850/26470 - total: 0.030105 - intent: 0.011984 - slot: 0.006138
+epoch: 8 - step: 18900/26470 - total: 0.066484 - intent: 0.007301 - slot: 0.051881
+epoch: 8 - step: 18950/26470 - total: 0.049066 - intent: 0.006341 - slot: 0.036384
+epoch: 8 - step: 19000/26470 - total: 0.051848 - intent: 0.004808 - slot: 0.042232
+
+[Debug] Max Probability: 0.9473094344139099
+[Debug] Predicted 1s count: 21.0
+intent evalution result: precision: 0.97720, recall: 0.76810,  F1: 0.86010, current best 0.86050
+slot evalution result: precision: 0.93540, recall: 0.92030,  F1: 0.92780, current best 0.92830
+
+epoch: 8 - step: 19050/26470 - total: 0.014267 - intent: 0.003228 - slot: 0.007812
+epoch: 8 - step: 19100/26470 - total: 0.032988 - intent: 0.004747 - slot: 0.023493
+epoch: 8 - step: 19150/26470 - total: 0.034313 - intent: 0.005189 - slot: 0.023935
+epoch: 8 - step: 19200/26470 - total: 0.094442 - intent: 0.007254 - slot: 0.079933
+epoch: 8 - step: 19250/26470 - total: 0.019586 - intent: 0.004332 - slot: 0.010923
+epoch: 8 - step: 19300/26470 - total: 0.051548 - intent: 0.008311 - slot: 0.034926
+epoch: 8 - step: 19350/26470 - total: 0.016520 - intent: 0.007122 - slot: 0.002275
+epoch: 8 - step: 19400/26470 - total: 0.019204 - intent: 0.004095 - slot: 0.011014
+epoch: 8 - step: 19450/26470 - total: 0.314553 - intent: 0.003471 - slot: 0.307611
+epoch: 8 - step: 19500/26470 - total: 0.008817 - intent: 0.003575 - slot: 0.001667
+epoch: 8 - step: 19550/26470 - total: 0.032149 - intent: 0.008627 - slot: 0.014895
+epoch: 8 - step: 19600/26470 - total: 0.053044 - intent: 0.005670 - slot: 0.041704
+epoch: 8 - step: 19650/26470 - total: 0.045258 - intent: 0.005960 - slot: 0.033337
+epoch: 8 - step: 19700/26470 - total: 0.158099 - intent: 0.004118 - slot: 0.149863
+epoch: 8 - step: 19750/26470 - total: 0.028931 - intent: 0.005469 - slot: 0.017993
+epoch: 8 - step: 19800/26470 - total: 0.022884 - intent: 0.007226 - slot: 0.008432
+epoch: 8 - step: 19850/26470 - total: 0.016112 - intent: 0.003497 - slot: 0.009119
+epoch: 8 - step: 19900/26470 - total: 0.045136 - intent: 0.005243 - slot: 0.034649
+epoch: 8 - step: 19950/26470 - total: 0.021305 - intent: 0.004443 - slot: 0.012418
+epoch: 8 - step: 20000/26470 - total: 0.024232 - intent: 0.007890 - slot: 0.008452
+
+[Debug] Max Probability: 0.9231381416320801
+[Debug] Predicted 1s count: 21.0
+Model saved at step 20000 with Intent F1: 0.8548, Slot F1: 0.9297
+intent evalution result: precision: 0.97580, recall: 0.76060,  F1: 0.85480, current best 0.86050
+slot evalution result: precision: 0.93580, recall: 0.92360,  F1: 0.92970, current best 0.92970
+
+epoch: 8 - step: 20050/26470 - total: 0.037063 - intent: 0.004079 - slot: 0.028906
+epoch: 8 - step: 20100/26470 - total: 0.099671 - intent: 0.007629 - slot: 0.084413
+epoch: 8 - step: 20150/26470 - total: 0.017509 - intent: 0.006741 - slot: 0.004026
+epoch: 8 - step: 20200/26470 - total: 0.041480 - intent: 0.003050 - slot: 0.035380
+epoch: 8 - step: 20250/26470 - total: 0.044946 - intent: 0.009736 - slot: 0.025475
+epoch: 8 - step: 20300/26470 - total: 0.030876 - intent: 0.006912 - slot: 0.017053
+epoch: 8 - step: 20350/26470 - total: 0.089172 - intent: 0.004758 - slot: 0.079656
+epoch: 8 - step: 20400/26470 - total: 0.027587 - intent: 0.005716 - slot: 0.016155
+epoch: 8 - step: 20450/26470 - total: 0.028581 - intent: 0.005335 - slot: 0.017911
+epoch: 8 - step: 20500/26470 - total: 0.016505 - intent: 0.006789 - slot: 0.002928
+epoch: 8 - step: 20550/26470 - total: 0.020884 - intent: 0.009603 - slot: 0.001678
+epoch: 8 - step: 20600/26470 - total: 0.028292 - intent: 0.008775 - slot: 0.010741
+epoch: 8 - step: 20650/26470 - total: 0.060244 - intent: 0.006950 - slot: 0.046345
+epoch: 8 - step: 20700/26470 - total: 0.051858 - intent: 0.003933 - slot: 0.043992
+epoch: 8 - step: 20750/26470 - total: 0.029250 - intent: 0.004862 - slot: 0.019526
+epoch: 8 - step: 20800/26470 - total: 0.078557 - intent: 0.007252 - slot: 0.064052
+epoch: 8 - step: 20850/26470 - total: 0.037996 - intent: 0.005264 - slot: 0.027468
+epoch: 8 - step: 20900/26470 - total: 0.038664 - intent: 0.005648 - slot: 0.027367
+epoch: 8 - step: 20950/26470 - total: 0.050376 - intent: 0.004842 - slot: 0.040691
+epoch: 8 - step: 21000/26470 - total: 0.015673 - intent: 0.005216 - slot: 0.005241
+
+[Debug] Max Probability: 0.9306282997131348
+[Debug] Predicted 1s count: 21.0
+intent evalution result: precision: 0.97430, recall: 0.76910,  F1: 0.85970, current best 0.86050
+slot evalution result: precision: 0.93340, recall: 0.91890,  F1: 0.92610, current best 0.92970
+
+epoch: 8 - step: 21050/26470 - total: 0.033333 - intent: 0.004684 - slot: 0.023965
+epoch: 8 - step: 21100/26470 - total: 0.040138 - intent: 0.006179 - slot: 0.027779
+epoch: 8 - step: 21150/26470 - total: 0.015182 - intent: 0.006386 - slot: 0.002409
+epoch: 9 - step: 21200/26470 - total: 0.025563 - intent: 0.004529 - slot: 0.016505
+epoch: 9 - step: 21250/26470 - total: 0.015111 - intent: 0.004756 - slot: 0.005599
+epoch: 9 - step: 21300/26470 - total: 0.017950 - intent: 0.004591 - slot: 0.008768
+epoch: 9 - step: 21350/26470 - total: 0.017964 - intent: 0.006140 - slot: 0.005683
+epoch: 9 - step: 21400/26470 - total: 0.077147 - intent: 0.004845 - slot: 0.067457
+epoch: 9 - step: 21450/26470 - total: 0.040574 - intent: 0.004914 - slot: 0.030746
+epoch: 9 - step: 21500/26470 - total: 0.024134 - intent: 0.011185 - slot: 0.001765
+epoch: 9 - step: 21550/26470 - total: 0.053676 - intent: 0.006469 - slot: 0.040738
+epoch: 9 - step: 21600/26470 - total: 0.105553 - intent: 0.007363 - slot: 0.090828
+epoch: 9 - step: 21650/26470 - total: 0.016657 - intent: 0.004454 - slot: 0.007748
+epoch: 9 - step: 21700/26470 - total: 0.044191 - intent: 0.008099 - slot: 0.027994
+epoch: 9 - step: 21750/26470 - total: 0.038510 - intent: 0.005364 - slot: 0.027782
+epoch: 9 - step: 21800/26470 - total: 0.013561 - intent: 0.004370 - slot: 0.004821
+epoch: 9 - step: 21850/26470 - total: 0.060323 - intent: 0.008815 - slot: 0.042693
+epoch: 9 - step: 21900/26470 - total: 0.029350 - intent: 0.005594 - slot: 0.018162
+epoch: 9 - step: 21950/26470 - total: 0.027864 - intent: 0.006790 - slot: 0.014284
+epoch: 9 - step: 22000/26470 - total: 0.035208 - intent: 0.006232 - slot: 0.022743
+
+[Debug] Max Probability: 0.942399263381958
+[Debug] Predicted 1s count: 20.0
+intent evalution result: precision: 0.97430, recall: 0.75760,  F1: 0.85240, current best 0.86050
+slot evalution result: precision: 0.93700, recall: 0.92190,  F1: 0.92940, current best 0.92970
+
+epoch: 9 - step: 22050/26470 - total: 0.026722 - intent: 0.004881 - slot: 0.016959
+epoch: 9 - step: 22100/26470 - total: 0.018654 - intent: 0.007634 - slot: 0.003385
+epoch: 9 - step: 22150/26470 - total: 0.014596 - intent: 0.005635 - slot: 0.003326
+epoch: 9 - step: 22200/26470 - total: 0.093422 - intent: 0.004304 - slot: 0.084815
+epoch: 9 - step: 22250/26470 - total: 0.018576 - intent: 0.005012 - slot: 0.008552
+epoch: 9 - step: 22300/26470 - total: 0.014653 - intent: 0.004980 - slot: 0.004693
+epoch: 9 - step: 22350/26470 - total: 0.079526 - intent: 0.005488 - slot: 0.068549
+epoch: 9 - step: 22400/26470 - total: 0.017514 - intent: 0.004501 - slot: 0.008511
+epoch: 9 - step: 22450/26470 - total: 0.028010 - intent: 0.005110 - slot: 0.017790
+epoch: 9 - step: 22500/26470 - total: 0.032037 - intent: 0.008264 - slot: 0.015509
+epoch: 9 - step: 22550/26470 - total: 0.025668 - intent: 0.005676 - slot: 0.014317
+epoch: 9 - step: 22600/26470 - total: 0.079389 - intent: 0.003581 - slot: 0.072226
+epoch: 9 - step: 22650/26470 - total: 0.017423 - intent: 0.004185 - slot: 0.009054
+epoch: 9 - step: 22700/26470 - total: 0.156188 - intent: 0.007583 - slot: 0.141023
+epoch: 9 - step: 22750/26470 - total: 0.045365 - intent: 0.005416 - slot: 0.034533
+epoch: 9 - step: 22800/26470 - total: 0.165773 - intent: 0.003236 - slot: 0.159302
+epoch: 9 - step: 22850/26470 - total: 0.028195 - intent: 0.006674 - slot: 0.014847
+epoch: 9 - step: 22900/26470 - total: 0.036597 - intent: 0.006422 - slot: 0.023753
+epoch: 9 - step: 22950/26470 - total: 0.031765 - intent: 0.003467 - slot: 0.024831
+epoch: 9 - step: 23000/26470 - total: 0.022184 - intent: 0.005896 - slot: 0.010391
+
+[Debug] Max Probability: 0.9260753393173218
+[Debug] Predicted 1s count: 21.0
+Model saved at step 23000 with Intent F1: 0.8541, Slot F1: 0.9300
+intent evalution result: precision: 0.97670, recall: 0.75890,  F1: 0.85410, current best 0.86050
+slot evalution result: precision: 0.93720, recall: 0.92290,  F1: 0.93000, current best 0.93000
+
+epoch: 9 - step: 23050/26470 - total: 0.039581 - intent: 0.004352 - slot: 0.030876
+epoch: 9 - step: 23100/26470 - total: 0.011967 - intent: 0.005452 - slot: 0.001062
+epoch: 9 - step: 23150/26470 - total: 0.235040 - intent: 0.006160 - slot: 0.222721
+epoch: 9 - step: 23200/26470 - total: 0.041288 - intent: 0.009391 - slot: 0.022506
+epoch: 9 - step: 23250/26470 - total: 0.034052 - intent: 0.006566 - slot: 0.020921
+epoch: 9 - step: 23300/26470 - total: 0.052115 - intent: 0.005620 - slot: 0.040874
+epoch: 9 - step: 23350/26470 - total: 0.031478 - intent: 0.003921 - slot: 0.023637
+epoch: 9 - step: 23400/26470 - total: 0.148860 - intent: 0.008335 - slot: 0.132190
+epoch: 9 - step: 23450/26470 - total: 0.016239 - intent: 0.004325 - slot: 0.007589
+epoch: 9 - step: 23500/26470 - total: 0.011388 - intent: 0.004517 - slot: 0.002354
+epoch: 9 - step: 23550/26470 - total: 0.030047 - intent: 0.003955 - slot: 0.022136
+epoch: 9 - step: 23600/26470 - total: 0.047540 - intent: 0.006786 - slot: 0.033968
+epoch: 9 - step: 23650/26470 - total: 0.044804 - intent: 0.004339 - slot: 0.036127
+epoch: 9 - step: 23700/26470 - total: 0.028854 - intent: 0.006342 - slot: 0.016170
+epoch: 9 - step: 23750/26470 - total: 0.022356 - intent: 0.007741 - slot: 0.006875
+epoch: 9 - step: 23800/26470 - total: 0.033452 - intent: 0.002421 - slot: 0.028610
+epoch: 10 - step: 23850/26470 - total: 0.069106 - intent: 0.005667 - slot: 0.057772
+epoch: 10 - step: 23900/26470 - total: 0.034778 - intent: 0.007175 - slot: 0.020429
+epoch: 10 - step: 23950/26470 - total: 0.109652 - intent: 0.004989 - slot: 0.099673
+epoch: 10 - step: 24000/26470 - total: 0.098362 - intent: 0.004591 - slot: 0.089181
+
+[Debug] Max Probability: 0.9202954173088074
+[Debug] Predicted 1s count: 22.0
+Model saved at step 24000 with Intent F1: 0.8633, Slot F1: 0.9287
+intent evalution result: precision: 0.97450, recall: 0.77480,  F1: 0.86330, current best 0.86330
+slot evalution result: precision: 0.93560, recall: 0.92180,  F1: 0.92870, current best 0.93000
+
+epoch: 10 - step: 24050/26470 - total: 0.019678 - intent: 0.006697 - slot: 0.006283
+epoch: 10 - step: 24100/26470 - total: 0.020549 - intent: 0.005626 - slot: 0.009297
+epoch: 10 - step: 24150/26470 - total: 0.019339 - intent: 0.006879 - slot: 0.005581
+epoch: 10 - step: 24200/26470 - total: 0.100340 - intent: 0.004692 - slot: 0.090957
+epoch: 10 - step: 24250/26470 - total: 0.063886 - intent: 0.008052 - slot: 0.047783
+epoch: 10 - step: 24300/26470 - total: 0.020073 - intent: 0.005628 - slot: 0.008817
+epoch: 10 - step: 24350/26470 - total: 0.015583 - intent: 0.006811 - slot: 0.001960
+epoch: 10 - step: 24400/26470 - total: 0.030540 - intent: 0.006143 - slot: 0.018254
+epoch: 10 - step: 24450/26470 - total: 0.011319 - intent: 0.005205 - slot: 0.000908
+epoch: 10 - step: 24500/26470 - total: 0.070458 - intent: 0.007392 - slot: 0.055675
+epoch: 10 - step: 24550/26470 - total: 0.052264 - intent: 0.006011 - slot: 0.040242
+epoch: 10 - step: 24600/26470 - total: 0.032690 - intent: 0.002535 - slot: 0.027621
+epoch: 10 - step: 24650/26470 - total: 0.013066 - intent: 0.004242 - slot: 0.004582
+epoch: 10 - step: 24700/26470 - total: 0.023304 - intent: 0.004852 - slot: 0.013599
+epoch: 10 - step: 24750/26470 - total: 0.021680 - intent: 0.003794 - slot: 0.014092
+epoch: 10 - step: 24800/26470 - total: 0.034286 - intent: 0.005696 - slot: 0.022895
+epoch: 10 - step: 24850/26470 - total: 0.010300 - intent: 0.003794 - slot: 0.002712
+epoch: 10 - step: 24900/26470 - total: 0.035975 - intent: 0.007199 - slot: 0.021577
+epoch: 10 - step: 24950/26470 - total: 0.026989 - intent: 0.009280 - slot: 0.008430
+epoch: 10 - step: 25000/26470 - total: 0.047484 - intent: 0.006315 - slot: 0.034854
+
+[Debug] Max Probability: 0.909127950668335
+[Debug] Predicted 1s count: 21.0
+intent evalution result: precision: 0.97700, recall: 0.75790,  F1: 0.85370, current best 0.86330
+slot evalution result: precision: 0.93560, recall: 0.92240,  F1: 0.92900, current best 0.93000
+
+epoch: 10 - step: 25050/26470 - total: 0.014465 - intent: 0.005787 - slot: 0.002891
+epoch: 10 - step: 25100/26470 - total: 0.030636 - intent: 0.006803 - slot: 0.017030
+epoch: 10 - step: 25150/26470 - total: 0.056326 - intent: 0.010509 - slot: 0.035308
+epoch: 10 - step: 25200/26470 - total: 0.008183 - intent: 0.003465 - slot: 0.001252
+epoch: 10 - step: 25250/26470 - total: 0.018557 - intent: 0.007361 - slot: 0.003834
+epoch: 10 - step: 25300/26470 - total: 0.085711 - intent: 0.007073 - slot: 0.071565
+epoch: 10 - step: 25350/26470 - total: 0.016906 - intent: 0.005374 - slot: 0.006158
+epoch: 10 - step: 25400/26470 - total: 0.025052 - intent: 0.005600 - slot: 0.013853
+epoch: 10 - step: 25450/26470 - total: 0.024874 - intent: 0.005174 - slot: 0.014526
+epoch: 10 - step: 25500/26470 - total: 0.019171 - intent: 0.004917 - slot: 0.009337
+epoch: 10 - step: 25550/26470 - total: 0.022720 - intent: 0.004454 - slot: 0.013812
+epoch: 10 - step: 25600/26470 - total: 0.048391 - intent: 0.007142 - slot: 0.034106
+epoch: 10 - step: 25650/26470 - total: 0.014069 - intent: 0.004059 - slot: 0.005951
+epoch: 10 - step: 25700/26470 - total: 0.014368 - intent: 0.005202 - slot: 0.003965
+epoch: 10 - step: 25750/26470 - total: 0.040665 - intent: 0.005819 - slot: 0.029028
+epoch: 10 - step: 25800/26470 - total: 0.014781 - intent: 0.006147 - slot: 0.002487
+epoch: 10 - step: 25850/26470 - total: 0.041321 - intent: 0.005135 - slot: 0.031051
+epoch: 10 - step: 25900/26470 - total: 0.048714 - intent: 0.007671 - slot: 0.033371
+epoch: 10 - step: 25950/26470 - total: 0.022343 - intent: 0.005334 - slot: 0.011675
+epoch: 10 - step: 26000/26470 - total: 0.049370 - intent: 0.007600 - slot: 0.034170
+
+[Debug] Max Probability: 0.9113464951515198
+[Debug] Predicted 1s count: 21.0
+intent evalution result: precision: 0.97590, recall: 0.76330,  F1: 0.85660, current best 0.86330
+slot evalution result: precision: 0.93480, recall: 0.92120,  F1: 0.92800, current best 0.93000
+
+epoch: 10 - step: 26050/26470 - total: 0.057084 - intent: 0.007765 - slot: 0.041553
+epoch: 10 - step: 26100/26470 - total: 0.037895 - intent: 0.007366 - slot: 0.023163
+epoch: 10 - step: 26150/26470 - total: 0.060871 - intent: 0.003619 - slot: 0.053633
+epoch: 10 - step: 26200/26470 - total: 0.060705 - intent: 0.008335 - slot: 0.044036
+epoch: 10 - step: 26250/26470 - total: 0.019045 - intent: 0.007971 - slot: 0.003102
+epoch: 10 - step: 26300/26470 - total: 0.010432 - intent: 0.004233 - slot: 0.001966
+epoch: 10 - step: 26350/26470 - total: 0.018321 - intent: 0.005286 - slot: 0.007749
+epoch: 10 - step: 26400/26470 - total: 0.025682 - intent: 0.007492 - slot: 0.010698
+epoch: 10 - step: 26450/26470 - total: 0.026164 - intent: 0.007146 - slot: 0.011872
+
+[Debug] Max Probability: 0.931180477142334
+[Debug] Predicted 1s count: 20.0
+
+[Final Test] Intent: {'Precision': 0.9692, 'Recall': 0.771, 'F1': 0.8588}
+[Final Test] Slot: {'Precision': 0.9412, 'Recall': 0.9286, 'F1': 0.9348}
+intents:  Request+景点+门票+
+Inform+景点+名称:  天安门广场
