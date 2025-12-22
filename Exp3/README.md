@@ -1,52 +1,55 @@
-# Exp3
+## 题目一：对话意图识别
 
-## Overview
-This experiment contains code, notebooks, and outputs for **Experiment 3**.
+深度学习课程期末大作业实验 3。主要包含模型训练/测试脚本、数据分析脚本与训练日志。
 
-- Notebooks are primarily authored in Jupyter.
-- A script is provided to convert notebooks to a plain `.py` file for easier submission/review.
+---
 
-## Notebook conversion
+## 1. Notebook 与脚本互转（.ipynb ↔ .py）
 
-Convert a notebook to a Python script (keeps cell structure as comments):
+为了便于本地调试与命令行运行，可以将 `.ipynb` 转为 `.py`：
 
 ```bash
-jupyter nbconvert --to script exp3.ipynb
+jupyter nbconvert --to script *.ipynb
 ```
 
-If you want a cleaner Python-only export:
+也可以从 `.py` 转回 notebook：
 
 ```bash
-jupyter nbconvert --to python exp3.ipynb
+jupyter nbconvert --to notebook your_filename.py
 ```
 
-> Tip: if your notebook name differs, replace `exp3.ipynb` with the actual filename.
+> 建议：如果只想导出更“干净”的纯 Python 文件，也可以使用 `--to python`。
 
-## CUDA / cuDNN note
+---
 
-Training will run on CPU by default. To use a GPU, make sure:
+## 2. 本地 Paddle + CUDA/cuDNN 环境说明
 
-- The **NVIDIA driver** is installed and compatible with your GPU.
-- Your **PyTorch** build matches your installed **CUDA** version.
-- **cuDNN** is available (most PyTorch CUDA wheels bundle cuDNN).
+如果你是在本地 GPU 环境运行 Paddle，可能会遇到 **cuDNN 动态库找不到**（例如 `libcudnn.so` 相关）的报错。
 
-You can quickly sanity-check GPU availability in Python:
+一种常见的处理方式是将虚拟环境中 cuDNN 的库目录加入 `LD_LIBRARY_PATH`，例如：
 
-```python
-import torch
-print(torch.cuda.is_available())
-print(torch.version.cuda)
+```bash
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/liliehao/workspace/anaconda3/envs/paddle/lib/python3.10/site-packages/nvidia/cudnn/lib
 ```
 
-## Files in this folder
+> 提示：上述路径与环境名（`envs/paddle`）、Python 版本（`python3.10`）都可能因人而异，请按你的实际安装位置调整。
 
-### Scripts
+---
 
-- `exp3.py` — main script (typically generated from the notebook)
-- `convert_to_py.sh` — helper script to convert notebooks (`nbconvert`)
+## 3. 关键文件
 
-### Logs / outputs
+### 训练脚本
 
-- `nohup.out` — stdout/stderr captured from background runs
-- `train.log` — training log (if generated)
-- `*.pt` / `*.pth` — saved model checkpoints (if generated)
+- `main.py`
+
+### 数据分析脚本
+
+- `analyze_data.py`
+
+### 训练日志文件
+
+- `record_p5.txt`
+- `record_lambda1.txt`
+- `record_lambda2.txt`
+- `record_lambda5.txt`
+- `record_lambda8.txt`
