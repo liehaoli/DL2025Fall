@@ -12,8 +12,11 @@ jupyter nbconvert --to notebook your_filename.py
 ```
 
 训练脚本：
-
 main.py
+
+数据分析脚本：
+analyze_data.py
+
 
 
 训练日志文件：
